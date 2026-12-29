@@ -1,0 +1,25 @@
+{
+  "name": "voice-ledger",
+  "version": "0.1.0",
+  "private": true,
+  "license": "UNLICENSED",
+  "type": "module",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "demo": "node demo.ts",
+    "typecheck": "tsc",
+    "test": "vitest run",
+    "table": "node scripts/table.ts",
+    "check": "npm run typecheck && npm test && npm run demo"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "^0.3.0",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "fast-check": "^4.1.1",
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.0"
+  }
+}
